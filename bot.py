@@ -51,11 +51,7 @@ def tanlash(call):
         bot.answer_callback_query(call.id, "Avval rasm yuboring!")
         return
 
-    if call.data != "fon":
-        bot.answer_callback_query(call.id, "Bu funksiya keyingi bosqichda ulanadi.")
-        return
-
-    bot.answer_callback_query(call.id, "Rasm tahrirlanmoqda...")
+     bot.answer_callback_query(call.id, "Rasm tahrirlanmoqda...")
     bot.send_message(chat_id, "⏳ Rasm tayyorlanmoqda, kuting...")
 
     try:
